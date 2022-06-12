@@ -1,3 +1,19 @@
-Welcome! This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn GitOps](https://github.com/keptn/community/tree/main/mentorship/gsoc/2022/projects/gitops-entity-CRDs) project. This is in addition to:
+# Welcome
+This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn GitOps](https://github.com/keptn/community/tree/main/mentorship/gsoc/2022/projects/gitops-entity-CRDs) project. This is in addition to:
 * Discussions in `#wg-keptn-gitops-operator` on [Keptn Slack](https://keptn.sh/community/#slack) 
 * Bi-weekly updates which can be found on the [Keptn Calendar](https://calendar.google.com/calendar/u/0/embed?src=dynatrace.com_abjrh1ukf18ih477tb1ekag2ag@group.calendar.google.com)
+
+# Daily Standups
+The standups below are sorted in descending order of date. 
+
+## June 12/22
+* What did I do yesterday?
+    * Finished learning about Keptn quality gates
+    * Created project kanban board
+* What will I do today?
+    * Create wiki for asynchronous daily standups
+    * Edit calendar to use zoom subscriptions to be able to record meetings
+    * Create detailed issue for SLI/SLO to add to project kanban board
+* What are my blockers?
+    * Unable to edit community calendar items myself (reached out to Oleg about this)
+
