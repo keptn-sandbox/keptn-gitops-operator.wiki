@@ -6,6 +6,16 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## June 13/22
+* What did I do yesterday?
+    * Created a wiki for asynchronous daily standups
+    * Started writing issues for SLI and SLO configurations to add to project kanban board
+* What will I do today?
+    * Complete issues for SLI and SLO configurations to add to project kanban board
+    * Create agenda for bi-weekly meeting
+* What are my blockers?
+    * None
+
 ## June 12/22
 * What did I do yesterday?
     * Finished learning about Keptn quality gates
@@ -16,4 +26,3 @@ The standups below are sorted in descending order of date.
     * Create detailed issue for SLI/SLO to add to project kanban board
 * What are my blockers?
     * Unable to edit community calendar items myself (reached out to Oleg about this)
-
