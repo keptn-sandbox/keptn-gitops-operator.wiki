@@ -6,6 +6,16 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## June 14/22
+* What did I do yesterday?
+    * Create an issue for SLI controller + CRD and added it to project board
+* What will I do today?
+    * Continue elaboration for https://github.com/keptn-sandbox/keptn-gitops-operator/issues/40
+    * Lead bi-weekly meeting
+    * Create bi-weekly meeting video 
+* What are my blockers?
+    * Creating a YouTube playlist or otherwise for bi-weekly meetings (to ask Oleg)
+
 ## June 13/22
 * What did I do yesterday?
     * Created a wiki for asynchronous daily standups
