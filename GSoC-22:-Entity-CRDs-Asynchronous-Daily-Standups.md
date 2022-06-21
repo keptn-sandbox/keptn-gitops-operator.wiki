@@ -6,6 +6,15 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## June 21/22
+* What did I do yesterday?
+    * Continue elaboration for https://github.com/keptn-sandbox/keptn-gitops-operator/issues/40
+    * Set up dev environment for the Keptn GitOps Operator
+* What will I do today?
+    * Continue elaboration for https://github.com/keptn-sandbox/keptn-gitops-operator/issues/40
+* What are my blockers?
+    * None
+
 ## June 14/22
 * What did I do yesterday?
     * Create an issue for SLI controller + CRD and added it to project board
