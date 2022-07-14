@@ -6,6 +6,12 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 14/22
+* What did I do today?
+    * Met with each mentor and received approval to extend timeline of project by one month
+* What are my blockers?
+    * None
+
 ## June 21/22
 * What did I do yesterday?
     * Continue elaboration for https://github.com/keptn-sandbox/keptn-gitops-operator/issues/40
