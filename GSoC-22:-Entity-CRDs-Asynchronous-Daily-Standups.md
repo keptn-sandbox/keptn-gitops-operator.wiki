@@ -6,9 +6,18 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 15/22
+* What did I do today?
+    * Weekly Update Meeting
+    * Received approval from Oleg to extend timeline
+* What are my blockers?
+    * None
+
 ## July 14/22
 * What did I do today?
     * Met with each mentor and received approval to extend timeline of project by one month
+    * Began working on breaking down issues into smaller pieces
+    * Prepared for Weekly Update Meeting
 * What are my blockers?
     * None
 
