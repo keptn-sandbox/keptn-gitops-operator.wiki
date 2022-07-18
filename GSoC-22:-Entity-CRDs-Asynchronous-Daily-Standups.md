@@ -6,6 +6,14 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 18/22
+* What did I do today?
+    * Set up Dynatrace
+    * Begin setting up AWS EC2 and Keptn installation using k3s
+    * Procide Weekly Update Meeting recording
+* What are my blockers?
+    * None
+
 ## July 15/22
 * What did I do today?
     * Weekly Update Meeting
