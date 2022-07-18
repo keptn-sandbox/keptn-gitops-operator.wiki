@@ -10,7 +10,7 @@ The standups below are sorted in descending order of date.
 * What did I do today?
     * Set up Dynatrace
     * Begin setting up AWS EC2 and Keptn installation using k3s
-    * Procide Weekly Update Meeting recording
+    * Provide Weekly Update Meeting recording
 * What are my blockers?
     * None
 
