@@ -6,6 +6,12 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 20/22
+* What did I do today?
+    * Prep & participate in Community Meeting
+* What are my blockers?
+    * None
+
 ## July 18/22
 * What did I do today?
     * Set up Dynatrace
