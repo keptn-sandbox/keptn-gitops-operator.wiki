@@ -6,9 +6,15 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 23/22
+* What did I do today?
+    * Complete setting up Keptn on k3s with Demo projects on AWS EC2 instance
+* What are my blockers?
+    * None
+
 ## July 20/22
 * What did I do today?
-    * Prep & participate in Community Meeting
+    * Prep for & participate in Community Meeting
 * What are my blockers?
     * None
 
