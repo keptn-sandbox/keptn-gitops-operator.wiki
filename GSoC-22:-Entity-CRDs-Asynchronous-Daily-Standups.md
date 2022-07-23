@@ -8,7 +8,7 @@ The standups below are sorted in descending order of date.
 
 ## July 23/22
 * What did I do today?
-    * Complete setting up [Keptn on k3s](https://github.com/keptn-sandbox/keptn-on-k3s#keptn-with-dynatrace-for-all-use-cases-and-samples) on AWS EC2 instance 
+    * Complete setting up [Keptn on k3s](https://github.com/keptn-sandbox/keptn-on-k3s) on AWS EC2 instance 
 * What are my blockers?
     * None
 
