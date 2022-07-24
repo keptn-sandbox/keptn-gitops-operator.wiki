@@ -12,7 +12,7 @@ The standups below are sorted in descending order of date.
     * Begin setting up the [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator) locally
     * Begin implementation of the [Keptn SLI CRD and Controller](https://github.com/keptn-sandbox/keptn-gitops-operator/pull/42)
 * What are my blockers?
-    * None
+    * https://keptn.slack.com/archives/C032TB7BN3A/p1658692145944799
 
 ## July 23/22
 * What did I do today?
