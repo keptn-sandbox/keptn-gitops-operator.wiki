@@ -6,6 +6,13 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 24/22
+* What did I do today?
+    * Complete setting up the [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator) locally
+    * Begin implementation of the [Keptn SLI CRD and Controller](https://github.com/keptn-sandbox/keptn-gitops-operator/pull/42)
+* What are my blockers?
+    * None
+
 ## July 23/22
 * What did I do today?
     * Complete setting up [Keptn on k3s](https://github.com/keptn-sandbox/keptn-on-k3s) on AWS EC2 instance 
