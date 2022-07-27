@@ -9,14 +9,14 @@ The standups below are sorted in descending order of date.
 
 ## July 26/22
 * What did I do today?
-    * Complete successful deployment using [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator). Related discussions: https://keptn.slack.com/archives/C032TB7BN3A/p1658692145944799.
+    * Complete successful deployment using [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator) 🥇 
     * Continue implementation of the [Keptn SLI CRD and Controller](https://github.com/keptn-sandbox/keptn-gitops-operator/pull/42)
 * What are my blockers?
     * None
 
 ## July 25/22
 * What did I do today?
-    * Complete local dev setup of [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator). Related discussions: https://keptn.slack.com/archives/C032TB7BN3A/p1658692145944799.
+    * Complete local dev setup of [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator). Related discussions: https://keptn.slack.com/archives/C032TB7BN3A/p1658692145944799
     * Continue implementation of the [Keptn SLI CRD and Controller](https://github.com/keptn-sandbox/keptn-gitops-operator/pull/42)
 * What are my blockers?
     * None
