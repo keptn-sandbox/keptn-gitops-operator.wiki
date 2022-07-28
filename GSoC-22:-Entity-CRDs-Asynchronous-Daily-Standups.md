@@ -7,7 +7,7 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
-## July 27 & 28/22
+## July 27-28/22
 * What did I do today?
     * Marathon session to complete midterm presentations
     * Midterm Presentations 🚀
