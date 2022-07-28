@@ -7,6 +7,13 @@ This wiki page holds daily asynchronous standups for the [Entity CRDs for Keptn 
 # Daily Standups
 The standups below are sorted in descending order of date. 
 
+## July 27 & 28/22
+* What did I do today?
+    * Marathon session to complete midterm presentations
+    * Midterm Presentations 🚀
+* What are my blockers?
+    * None
+
 ## July 26/22
 * What did I do today?
     * Complete successful deployment using [Keptn GitOps Operator](https://github.com/keptn-sandbox/keptn-gitops-operator) 🥇 
